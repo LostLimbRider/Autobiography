@@ -18,11 +18,11 @@
 
 # Who We Are
 
-Lost Limb Riders is a nonprofit organization built by amputees, for amputees.
+Lost Limb Riders is a nonprofit organization built by amputees to serve people of all ages living with limb loss or limb differences, including children, teenagers, adults, older adults, and their families. Motorcycle participation is not required. **No one is left behind. No one stands alone.**
 
 Our mission is simple:
 
-Help people rediscover independence, confidence, purpose, and the freedom that comes with getting back on two wheels—and back into life.
+Help children and adults build or rediscover independence, confidence, purpose, and belonging through peer connection, adaptive opportunities, education, advocacy, and family support, including motorcycling for those who choose it.
 
 We believe an amputation is not the end of someone's story.
 
@@ -47,6 +47,8 @@ It's the beginning of a new chapter.
 🎗️ Charity fundraising
 
 📚 Education
+
+❤️ Children, youth, and family support (age-appropriate activities, parent and caregiver resources, and pediatric resource referrals as programs develop)
 
 ---
 
